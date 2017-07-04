@@ -1,6 +1,6 @@
 Я такой-то ловкий привет:D
 Студент 1 курса!
-[Анатолий](https://vk.com/artas_snow?z=photo142698151_456240440%2Falbum142698151_0%2Frev)
+[Анатолий](https://pp.userapi.com/c637427/v637427151/602ef/mOi4j_wPscw.jpg)
 Лабораторная Енисейские окна.
 https://artassnow.github.io/up/lab1/okna.html
 Лабораторная Основы HTML и CSS. Лаб1 
